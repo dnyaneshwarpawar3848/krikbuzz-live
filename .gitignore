@@ -1,0 +1,41 @@
+
+# Dependencies and build output
+node_modules/
+dist/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Logs and OS files
+*.log
+.DS_Store
+
+# Editor and AI tool files
+server/.cursor/
+server/.devin/
+
+# Generated backend files
+server/dist/
+server/src/**/*.js
+server/src/**/*.d.ts
+server/src/**/*.js.map
+server/src/**/*.d.ts.map
+
+# Temporary test file
+server/reset-test-password.ts
+
+# Additional AI tool files
+server/.agents/
+server/.claude/
+
+# Additional AI tool files
+server/.agents/
+server/.claude/
+
+# Generated TypeScript output
+server/src/**/*.js.map
+server/src/**/*.d.ts.map
+server/src/*.js.map
+server/src/*.d.ts.map
